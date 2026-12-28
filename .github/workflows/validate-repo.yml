@@ -1,0 +1,51 @@
+name: Validate Repository
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          lfs: false
+
+      - name: Check for unwanted notebook checkpoints
+        run: |
+          FOUND=$(git ls-files | grep -E '(\.ipynb_checkpoints/|-checkpoint\.(ipynb|py)$)' || true)
+          if [ -n "$FOUND" ]; then
+            echo "Error: Tracked checkpoint files detected:"
+            echo "$FOUND"
+            exit 1
+          fi
+          echo "No tracked notebook checkpoints found."
+
+      - name: Validate Jupyter notebook JSON syntax
+        run: |
+          python3 - <<'EOF'
+          import json
+          import pathlib
+          import sys
+
+          errors = []
+          notebooks = sorted(pathlib.Path(".").rglob("*.ipynb"))
+          for nb_path in notebooks:
+              try:
+                  with nb_path.open("r", encoding="utf-8") as f:
+                      data = json.load(f)
+                  if "cells" not in data or "nbformat" not in data:
+                      errors.append(f"{nb_path}: missing 'cells' or 'nbformat'")
+              except Exception as exc:
+                  errors.append(f"{nb_path}: {exc}")
+
+          print(f"Validated {len(notebooks)} notebook(s).")
+          if errors:
+              for err in errors:
+                  print(f"ERROR: {err}", file=sys.stderr)
+              sys.exit(1)
+          EOF
