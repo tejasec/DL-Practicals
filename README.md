@@ -1,4 +1,4 @@
-# Deep Learning & Neural Architectures — Semester VI Practicals
+# DL-Practicals
 
 [![Course Code](https://img.shields.io/badge/Course-26%20UBAI%20601-blue)](#course-overview)
 [![Credits](https://img.shields.io/badge/Credits-4-informational)](#course-overview)
@@ -13,7 +13,6 @@ Repository for the **Semester VI Deep Learning & Neural Architectures (DLNA)** p
 
 | Field | Details |
 | :--- | :--- |
-| **Course Code** | `26 UBAI 601` |
 | **Course Title** | Deep Learning & Neural Architectures (DLNA) |
 | **Credits** | 4 (4 lectures/week, 60 min each) |
 | **Type / Focus** | Major — Employability |
@@ -42,7 +41,7 @@ See [practicals/README.md](./practicals/README.md) for the full practical-by-pra
 ## Repository Contents (Tracked on GitHub)
 
 ```text
-DeepL/
+DL-Practicals/
 ├── practicals/                  # Practicals 01–14 (notebooks, PDFs, Word reports, data/, outputs/)
 ├── Assignments/                 # Problem sets, home tasks, and submissions
 ├── Reference Books/             # 4 reference textbooks (tracked via Git LFS)
@@ -55,8 +54,6 @@ DeepL/
 └── README.md
 ```
 
-> Local-only study folders (`notes/`, `exam-prep/`, `prerequisites/`, `scripts/`), the standalone syllabus file, raw datasets, virtual environments, `.ipynb_checkpoints/`, and editor swap files are excluded via [`.gitignore`](./.gitignore) and are **not** pushed to GitHub.
-
 ---
 
 ## Getting Started
@@ -65,7 +62,7 @@ DeepL/
 ```bash
 git lfs install
 git clone <your-repo-url>
-cd DeepL
+cd DL-Practicals
 git lfs pull
 ```
 
