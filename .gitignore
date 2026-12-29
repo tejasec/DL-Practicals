@@ -21,13 +21,11 @@ conda-env/
 *-checkpoint.py
 .jupyter/
 
-# Local datasets (keep directory placeholders)
+# Local raw/processed datasets (keep directory placeholders)
 data/raw/*
 !data/raw/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
-practicals/*/data/*
-!practicals/*/data/.gitkeep
 
 # Temporary / generated model training runs & logs
 runs/
@@ -57,8 +55,7 @@ desktop.ini
 ehthumbs.db
 
 # Local-only study & helper files (kept on disk, not pushed to GitHub)
-Deep Learning & Neural Architectures Syllabus.md
 exam-prep/
 notes/
 prerequisites/
-scripts/
+

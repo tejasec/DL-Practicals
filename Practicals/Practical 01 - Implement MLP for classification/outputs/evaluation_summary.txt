@@ -1,0 +1,28 @@
+Practical 01 — MLP Classification (Iris Dataset)
+==================================================
+Feature Names: ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)']
+Target Names: [np.str_('setosa'), np.str_('versicolor'), np.str_('virginica')]
+Training Data: (120, 4)
+Testing Data: (30, 4)
+Iterations Completed: 948
+Final Training Loss: 0.077651
+Model Accuracy: 96.666667 %
+
+Confusion Matrix:
+[[10  0  0]
+ [ 0  9  1]
+ [ 0  0 10]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        10
+  versicolor       1.00      0.90      0.95        10
+   virginica       0.91      1.00      0.95        10
+
+    accuracy                           0.97        30
+   macro avg       0.97      0.97      0.97        30
+weighted avg       0.97      0.97      0.97        30
+
+New Flower Sample: [5.1, 3.5, 1.4, 0.2]
+New Flower Prediction: setosa

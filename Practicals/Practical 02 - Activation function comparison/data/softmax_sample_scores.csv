@@ -1,0 +1,4 @@
+class,logit_score,softmax_probability
+Class A,2.0,0.6590011388859679
+Class B,1.0,0.24243297070471392
+Class C,0.1,0.09856589040931818
