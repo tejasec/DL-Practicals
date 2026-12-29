@@ -13,11 +13,7 @@ Repository for the **Semester VI Deep Learning & Neural Architectures (DLNA)** p
 
 | Field | Details |
 | :--- | :--- |
-| **Course Code** | `26 UBAI 601` |
 | **Course Title** | Deep Learning & Neural Architectures (DLNA) |
-| **Credits** | 4 (4 lectures/week, 60 min each) |
-| **Type / Focus** | Major — Employability |
-| **Assessment** | External SEE: 50 Marks (2 Hours) · Internal Assessment: 50 Marks |
 | **Syllabus** | [Deep Learning & Neural Architectures Syllabus.md](./Deep%20Learning%20%26%20Neural%20Architectures%20Syllabus.md) |
 
 ---
@@ -58,7 +54,6 @@ DL-Practicals/
 └── README.md
 ```
 
-> Local-only study folders (`exam-prep/`, `notes/`, `prerequisites/`), raw/processed datasets, virtual environments, `.ipynb_checkpoints/`, and editor swap files are excluded via [`.gitignore`](./.gitignore) and are **not** pushed to GitHub.
 
 ---
 
